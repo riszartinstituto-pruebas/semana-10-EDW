@@ -1,0 +1,28 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+h1{
+  text-align: center;
+}
+body{
+  padding: 10px;
+}
+ul{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+li{
+  border: solid green 2px;
+  padding: 5px 10px;
+  list-style: none;
+}
+a{
+  text-decoration: none;
+}
+
+li:hover{
+  background-color: rgb(163, 163, 211);
+  font-weight: 600;
+}
